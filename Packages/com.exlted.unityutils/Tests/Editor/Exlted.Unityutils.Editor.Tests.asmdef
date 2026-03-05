@@ -1,0 +1,14 @@
+{
+    "name": "Exlted.Unityutils.Editor.Tests",
+    "references": [
+        "Exlted.Unityutils.Editor",
+        "Exlted.Unityutils"
+    ],
+    "optionalUnityReferences": [
+        "TestAssemblies"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": []
+}

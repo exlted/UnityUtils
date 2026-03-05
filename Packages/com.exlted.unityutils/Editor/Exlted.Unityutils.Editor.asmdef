@@ -1,0 +1,10 @@
+{
+    "name": "Exlted.Unityutils.Editor",
+    "references": [
+      "Exlted.Unityutils"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": []
+}

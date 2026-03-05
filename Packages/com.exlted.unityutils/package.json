@@ -1,0 +1,19 @@
+{
+  "name": "com.exlted.unityutils",
+  "displayName": "UnityUtils",
+  "version": "0.1.0",
+  "unity": "6000.3",
+  "unityRelease": "9f1",
+  "description": "Utilities for Unity Projects. Built by exlted for exlted's projects",
+  "dependencies": {
+    "com.unity.test-framework": "1.6.0"
+  },
+  "author": {
+    "name": "Benjamin King",
+    "url": "https://github.com/exlted/UnityUtils",
+    "email": "benk@exlted.com"
+  },
+  "changelogUrl": "https://example.com/changelog.html",
+  "documentationUrl": "https://example.com/",
+  "licensesUrl": "https://example.com/licensing.html"
+}
