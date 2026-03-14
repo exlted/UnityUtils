@@ -1,7 +1,7 @@
 {
   "name": "com.exlted.unityutils",
   "displayName": "UnityUtils",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "unity": "6000.3",
   "unityRelease": "9f1",
   "description": "Utilities for Unity Projects. Built by exlted for exlted's projects",
